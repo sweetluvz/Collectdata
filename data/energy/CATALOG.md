@@ -12,8 +12,8 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/eia/region` | 137 | 100,048 | `period` | 2015-07-01T05:00Z | 2026-11-28T20:00Z | 59.9 MB |
 | `energy/eia/retail_sales` | 309 | 114,948 | `period` | 2001-01 | 2026-09 | 1.8 MB |
 | `energy/eia/subregion` | 95 | 69,321 | `period` | 2019-01-01T00:00Z | 2026-11-28T08:00Z | 12.4 MB |
-| `energy/europe/power` | 143 | 2,179,115 | `timestamp` | 2015-01-01T00:00Z | 2026-11-28T06:15Z | 98.1 MB |
-| `energy/europe/price` | 143 | 134,930 | `timestamp` | 2015-01-01T00:00Z | 2026-11-28T22:45Z | 4.6 MB |
+| `energy/europe/power` | 143 | 2,179,485 | `timestamp` | 2015-01-01T00:00Z | 2026-11-28T18:45Z | 98.1 MB |
+| `energy/europe/price` | 143 | 135,026 | `timestamp` | 2015-01-01T00:00Z | 2026-11-29T22:45Z | 4.6 MB |
 | `energy/gb/carbon_intensity` | 111 | 161,343 | `timestamp` | 2017-09-11T23:00Z | 2026-11-28T23:30Z | 1.0 MB |
 | `energy/gb/demand` | 130 | 187,379 | `timestamp` | 2016-02-29T23:30Z | 2026-11-28T07:30Z | 1.6 MB |
 | `energy/gb/generation` | 132 | 191,139 | `timestamp` | 2015-12-31T23:30Z | 2026-11-28T07:30Z | 5.4 MB |
