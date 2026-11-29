@@ -5,7 +5,7 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | Table | Files | Rows | Time column | From | To | Size |
 |---|---:|---:|---|---|---|---:|
 | `energy/aemo/price_demand` | 336 | 942,895 | `timestamp` | 1998-12-06T16:00Z | 2026-11-28T14:00Z | 30.1 MB |
-| `energy/airquality/observed` | 52 | 1,515,624 | `time` | 2022-08-01T00:00Z | 2026-11-28T20:00Z | 24.8 MB |
+| `energy/airquality/observed` | 52 | 1,516,064 | `time` | 2022-08-01T00:00Z | 2026-11-29T07:00Z | 24.8 MB |
 | `energy/eia/fuel_prices` | 491 | 130,532 | `period` | 1986-01-02 | 2026-11-24 | 1.0 MB |
 | `energy/eia/fuel_type` | 101 | 73,731 | `period` | 2018-07-01T05:00Z | 2026-11-28T07:00Z | 47.8 MB |
 | `energy/eia/interchange` | 137 | 100,012 | `period` | 2015-07-01T05:00Z | 2026-11-27T08:00Z | 61.1 MB |
@@ -19,9 +19,9 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/gb/generation` | 132 | 191,163 | `timestamp` | 2015-12-31T23:30Z | 2026-11-28T19:30Z | 5.4 MB |
 | `energy/nyiso/lbmp_da` | 323 | 235,920 | `timestamp` | 2000-01-01T05:00Z | 2026-11-30T04:00Z | 8.5 MB |
 | `energy/nyiso/lbmp_rt` | 323 | 235,432 | `timestamp` | 2000-01-01T05:00Z | 2026-11-28T20:00Z | 8.8 MB |
-| `energy/weather/era5` | 143 | 4,170,240 | `time` | 2015-01-01T00:00Z | 2026-11-22T23:00Z | 104.6 MB |
-| `energy/weather/forecast` | 3 | 255,666 | `issued_at` | 2026-09-27T08:00Z | 2026-11-28T20:00Z | 27.6 MB |
-| `energy/weather/observed` | 3 | 63,240 | `time` | 2026-09-24T00:00Z | 2026-11-28T20:00Z | 5.7 MB |
+| `energy/weather/era5` | 143 | 4,171,200 | `time` | 2015-01-01T00:00Z | 2026-11-23T23:00Z | 104.7 MB |
+| `energy/weather/forecast` | 3 | 257,266 | `issued_at` | 2026-09-27T08:00Z | 2026-11-29T07:00Z | 27.8 MB |
+| `energy/weather/observed` | 3 | 63,680 | `time` | 2026-09-24T00:00Z | 2026-11-29T07:00Z | 5.8 MB |
 
 ## Backfill progress
 
