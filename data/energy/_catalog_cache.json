@@ -2330,11 +2330,11 @@
   "sha1": "860849c353a9f3cd13e3b0bb5e6d4bbf1038ef19:2",
   "time_col": "timestamp"
  },
- "energy/aemo/price_demand/2026-09.csv": {
+ "energy/aemo/price_demand/2026-09.csv.gz": {
   "max": "2026-09-30T23:55Z",
   "min": "2026-09-01T00:00Z",
   "rows": 8640,
-  "sha1": "0a427978d18eeb20581d0e85460a36fb6ac04b96:2",
+  "sha1": "0123fd6f5e386571746623a5c250dc3378d9f5ca:2",
   "time_col": "timestamp"
  },
  "energy/aemo/price_demand/2026-10.csv": {
@@ -2694,11 +2694,11 @@
   "sha1": "44ebc4933c83a62120f4c8a8a213c539f5ff12f4:2",
   "time_col": "time"
  },
- "energy/airquality/observed/2026-09.csv": {
+ "energy/airquality/observed/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 28800,
-  "sha1": "07633d44c3c06baa3d1bf45daadcf6391c1d5507:2",
+  "sha1": "ad99591663c11bcb7290253493656427aadee36c:2",
   "time_col": "time"
  },
  "energy/airquality/observed/2026-10.csv": {
@@ -2709,10 +2709,17 @@
   "time_col": "time"
  },
  "energy/airquality/observed/2026-11.csv": {
-  "max": "2026-11-30T08:00Z",
+  "max": "2026-11-30T23:00Z",
   "min": "2026-11-01T00:00Z",
-  "rows": 28200,
-  "sha1": "c7cbd3e99f4dcab33f326448732ac30ec3f0d3d0:2",
+  "rows": 28800,
+  "sha1": "9ecbbbb5919025f48463e5e17e213497a12546e5:2",
+  "time_col": "time"
+ },
+ "energy/airquality/observed/2026-12.csv": {
+  "max": "2026-12-01T02:00Z",
+  "min": "2026-12-01T00:00Z",
+  "rows": 120,
+  "sha1": "03d9fe411305fa2bce6d909519d2c30db435f267:2",
   "time_col": "time"
  },
  "energy/eia/fuel_prices/1986-01.csv.gz": {
@@ -6131,11 +6138,11 @@
   "sha1": "9d32a7be387a0880103e63d32d149cc26e464a35:2",
   "time_col": "period"
  },
- "energy/eia/fuel_prices/2026-09.csv": {
+ "energy/eia/fuel_prices/2026-09.csv.gz": {
   "max": "2026-09-30",
   "min": "2026-09-01",
   "rows": 255,
-  "sha1": "745121570491d6c61da1c650b8b0403d48ae3f43:2",
+  "sha1": "f4517ff5ee9934040dc0e2d8aa6084cee9d41e99:2",
   "time_col": "period"
  },
  "energy/eia/fuel_prices/2026-10.csv": {
@@ -6838,11 +6845,11 @@
   "sha1": "b79a50032c64b14b421d34e93193f2d7168ebdbf:2",
   "time_col": "period"
  },
- "energy/eia/fuel_type/2026-09.csv": {
+ "energy/eia/fuel_type/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 720,
-  "sha1": "b2b06fcc1f58e6aa79156f765892017c53e761e4:2",
+  "sha1": "6a2d5e10faafc8f9df9788443a821c87aca185a3:2",
   "time_col": "period"
  },
  "energy/eia/fuel_type/2026-10.csv": {
@@ -7797,11 +7804,11 @@
   "sha1": "8781c198f85559b49950477cb401f58ee134b1f2:2",
   "time_col": "period"
  },
- "energy/eia/interchange/2026-09.csv": {
+ "energy/eia/interchange/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 720,
-  "sha1": "f043cd05fbda5324d8a2890b2393a667b4b352b3:2",
+  "sha1": "dbec57006b1fcb270646ebd6f59aa3dcd4b10ec0:2",
   "time_col": "period"
  },
  "energy/eia/interchange/2026-10.csv": {
@@ -8756,11 +8763,11 @@
   "sha1": "37e298e9a6e03d3935984f9c0d4f131c2c6c37f5:2",
   "time_col": "period"
  },
- "energy/eia/region/2026-09.csv": {
+ "energy/eia/region/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 720,
-  "sha1": "53dee13e1eb18218cc6c8e76f79f11ffad1e2fde:2",
+  "sha1": "d72e9f1d1af132cd632ebf0b2e4f17787162d4bc:2",
   "time_col": "period"
  },
  "energy/eia/region/2026-10.csv": {
@@ -10933,11 +10940,11 @@
   "sha1": "b2ae9a26219184c0c789da9f037e03c536445545:2",
   "time_col": "period"
  },
- "energy/eia/retail_sales/2026-09.csv": {
+ "energy/eia/retail_sales/2026-09.csv.gz": {
   "max": "2026-09",
   "min": "2026-09",
   "rows": 372,
-  "sha1": "214f85323703f67519b672ccad39f033951f116c:2",
+  "sha1": "f7114c1c0b263c9319acc34e8d11fdd06c465882:2",
   "time_col": "period"
  },
  "energy/eia/subregion/2019-01.csv.gz": {
@@ -11584,11 +11591,11 @@
   "sha1": "129e32a913ed943ee8e88a923ca740930b8a44a7:2",
   "time_col": "period"
  },
- "energy/eia/subregion/2026-09.csv": {
+ "energy/eia/subregion/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 720,
-  "sha1": "8f60ff0c5f0dd5dd455ba124139c924dd7d6b875:2",
+  "sha1": "d6b1e037bb9df7fa655e425940d35a848c296f99:2",
   "time_col": "period"
  },
  "energy/eia/subregion/2026-10.csv": {
@@ -12585,11 +12592,11 @@
   "sha1": "8560ae514d9038c9613074834e1271091a16cdf8:2",
   "time_col": "timestamp"
  },
- "energy/europe/power/2026-09.csv": {
+ "energy/europe/power/2026-09.csv.gz": {
   "max": "2026-09-30T23:45Z",
   "min": "2026-09-01T00:00Z",
   "rows": 24480,
-  "sha1": "d3658cae4c21dac48701e29b6cc439ef775e7e94:2",
+  "sha1": "c65ee05bca39ccb930a74eda4ee85f630e6ba3ab:2",
   "time_col": "timestamp"
  },
  "energy/europe/power/2026-10.csv": {
@@ -13586,11 +13593,11 @@
   "sha1": "4cefe0a76cd5575323974d7c8fab6ede7599bd02:2",
   "time_col": "timestamp"
  },
- "energy/europe/price/2026-09.csv": {
+ "energy/europe/price/2026-09.csv.gz": {
   "max": "2026-09-30T23:45Z",
   "min": "2026-09-01T00:00Z",
   "rows": 2880,
-  "sha1": "a21693e409cd45d0e0f8df057c8646ea6959af66:2",
+  "sha1": "d744de61867b70650a115b1519d2b2743517ad6b:2",
   "time_col": "timestamp"
  },
  "energy/europe/price/2026-10.csv": {
@@ -14363,11 +14370,11 @@
   "sha1": "23f8c98ade810b5260e3d7b7ad055a16edd7c716:2",
   "time_col": "timestamp"
  },
- "energy/gb/carbon_intensity/2026-09.csv": {
+ "energy/gb/carbon_intensity/2026-09.csv.gz": {
   "max": "2026-09-30T23:30Z",
   "min": "2026-09-01T00:00Z",
   "rows": 1440,
-  "sha1": "979848d34ed32803596bbe2d564b86de6f464c41:2",
+  "sha1": "52fd657983f754e4c1e606bcd84f3b9865289849:2",
   "time_col": "timestamp"
  },
  "energy/gb/carbon_intensity/2026-10.csv": {
@@ -15273,11 +15280,11 @@
   "sha1": "c881b06187d82e15925755e1f1ad51040e39f7e3:2",
   "time_col": "timestamp"
  },
- "energy/gb/demand/2026-09.csv": {
+ "energy/gb/demand/2026-09.csv.gz": {
   "max": "2026-09-30T23:30Z",
   "min": "2026-09-01T00:00Z",
   "rows": 1440,
-  "sha1": "de7d813cb78a34e167ff800c404a1d958064a00e:2",
+  "sha1": "569c403fd8409e174aa3961fe6d499907b1c01dc:2",
   "time_col": "timestamp"
  },
  "energy/gb/demand/2026-10.csv": {
@@ -16197,11 +16204,11 @@
   "sha1": "de97eb3e68abd67a6401e3eeff54f4a95d9ca818:2",
   "time_col": "timestamp"
  },
- "energy/gb/generation/2026-09.csv": {
+ "energy/gb/generation/2026-09.csv.gz": {
   "max": "2026-09-30T23:30Z",
   "min": "2026-09-01T00:00Z",
   "rows": 1440,
-  "sha1": "b63491fc1949d47f755f1a0f490ac166375e7196:2",
+  "sha1": "97c035d94942bdf69d11ff03e059a11341dd0909:2",
   "time_col": "timestamp"
  },
  "energy/gb/generation/2026-10.csv": {
@@ -18458,11 +18465,11 @@
   "sha1": "2fff022661f8210bdc4809ed1a4c4274d48562af:2",
   "time_col": "timestamp"
  },
- "energy/nyiso/lbmp_da/2026-09.csv": {
+ "energy/nyiso/lbmp_da/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 720,
-  "sha1": "24d7512b3bdec320c93d66d3b0cb8844e384f0f3:2",
+  "sha1": "020cf7d75632726c1693b1f670c818a9c8dff9ed:2",
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_da/2026-10.csv": {
@@ -20726,11 +20733,11 @@
   "sha1": "cefccc76205ecf9850db199cfdafc39df9f92085:2",
   "time_col": "timestamp"
  },
- "energy/nyiso/lbmp_rt/2026-09.csv": {
+ "energy/nyiso/lbmp_rt/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 720,
-  "sha1": "5a7b937815fd69b284f6774da694e0ee0f495241:2",
+  "sha1": "3386af7e3b2b466bb4dd0538475ee77dd2c9c5a4:2",
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_rt/2026-10.csv": {
@@ -21727,11 +21734,11 @@
   "sha1": "4d669437aa062319e4b44a8e3ef77c12a00ddda4:2",
   "time_col": "time"
  },
- "energy/weather/era5/2026-09.csv": {
+ "energy/weather/era5/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-01T00:00Z",
   "rows": 28800,
-  "sha1": "3109b4a38c3d4d10a3cdea604871790d2d73c594:2",
+  "sha1": "5fd52715cecdd6775aec5459d1d8f39449d1ef2f:2",
   "time_col": "time"
  },
  "energy/weather/era5/2026-10.csv": {
@@ -21742,17 +21749,17 @@
   "time_col": "time"
  },
  "energy/weather/era5/2026-11.csv": {
-  "max": "2026-11-24T23:00Z",
+  "max": "2026-11-25T23:00Z",
   "min": "2026-11-01T00:00Z",
-  "rows": 23040,
-  "sha1": "b66c2c47be17238481fe32846f8d486539d3da34:2",
+  "rows": 24000,
+  "sha1": "a4c0d00e3b7cb31d6fd6676315bc2bedf0355e2c:2",
   "time_col": "time"
  },
- "energy/weather/forecast/2026-09.csv": {
+ "energy/weather/forecast/2026-09.csv.gz": {
   "max": "2026-09-30T22:00Z",
   "min": "2026-09-27T08:00Z",
   "rows": 33138,
-  "sha1": "e04dc637a9e697fbb597e8e2059174e1d53e67d6:2",
+  "sha1": "93c7042a694195f916c42ca55b282b451969490c:2",
   "time_col": "issued_at"
  },
  "energy/weather/forecast/2026-10.csv": {
@@ -21769,11 +21776,18 @@
   "sha1": "3e497fd3604bb3821f7c3818d1680df79b445b0e:2",
   "time_col": "issued_at"
  },
- "energy/weather/observed/2026-09.csv": {
+ "energy/weather/forecast/2026-12.csv": {
+  "max": "2026-12-01T02:00Z",
+  "min": "2026-12-01T02:00Z",
+  "rows": 1800,
+  "sha1": "91af9b7f7b4fe6881d974e72dbe37eb53819543f:2",
+  "time_col": "issued_at"
+ },
+ "energy/weather/observed/2026-09.csv.gz": {
   "max": "2026-09-30T23:00Z",
   "min": "2026-09-24T00:00Z",
   "rows": 6720,
-  "sha1": "59ed54b014ca485800b852603f53081a300e6c23:2",
+  "sha1": "3bbbcd12ad8126d0938c2b20feb5a54355a3fe72:2",
   "time_col": "time"
  },
  "energy/weather/observed/2026-10.csv": {
@@ -21784,10 +21798,17 @@
   "time_col": "time"
  },
  "energy/weather/observed/2026-11.csv": {
-  "max": "2026-11-30T08:00Z",
+  "max": "2026-11-30T23:00Z",
   "min": "2026-11-01T00:00Z",
-  "rows": 28200,
-  "sha1": "5744715d56a62b1d850b523d336f75890d3b0788:2",
+  "rows": 28800,
+  "sha1": "d029e53b51f07adff39bbf7394215798dd9d5600:2",
+  "time_col": "time"
+ },
+ "energy/weather/observed/2026-12.csv": {
+  "max": "2026-12-01T02:00Z",
+  "min": "2026-12-01T00:00Z",
+  "rows": 120,
+  "sha1": "06a4b5bbb9d77e2cb6a9557e014bd20ce2ad4d5b:2",
   "time_col": "time"
  }
 }
