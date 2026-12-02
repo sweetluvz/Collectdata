@@ -6860,10 +6860,17 @@
   "time_col": "period"
  },
  "energy/eia/fuel_type/2026-11.csv": {
-  "max": "2026-11-30T07:00Z",
+  "max": "2026-11-30T23:00Z",
   "min": "2026-11-01T00:00Z",
-  "rows": 704,
-  "sha1": "3ada38b487e86ed7fcdcf0e9b2eccea18a43202d:2",
+  "rows": 720,
+  "sha1": "9de4968bd1e0675e8a84c7d4e783a6e8daaf2bdf:2",
+  "time_col": "period"
+ },
+ "energy/eia/fuel_type/2026-12.csv": {
+  "max": "2026-12-01T07:00Z",
+  "min": "2026-12-01T00:00Z",
+  "rows": 8,
+  "sha1": "7fd57b31dc09672d650932d62260a064e5fb034a:2",
   "time_col": "period"
  },
  "energy/eia/interchange/2015-07.csv.gz": {
@@ -7819,10 +7826,10 @@
   "time_col": "period"
  },
  "energy/eia/interchange/2026-11.csv": {
-  "max": "2026-11-29T08:00Z",
+  "max": "2026-11-30T08:00Z",
   "min": "2026-11-01T00:00Z",
-  "rows": 681,
-  "sha1": "c7b085fa3b0cb9f55677fe99610c99555649faf8:2",
+  "rows": 705,
+  "sha1": "e602bc5ef0d2c6cfffd0e73622e4ea9847e13474:2",
   "time_col": "period"
  },
  "energy/eia/region/2015-07.csv.gz": {
@@ -8781,14 +8788,14 @@
   "max": "2026-11-30T23:00Z",
   "min": "2026-11-01T00:00Z",
   "rows": 720,
-  "sha1": "aff48c4ad99450a584a17d1a645f03ac5ea41238:2",
+  "sha1": "c3b1d570d6237f112e8a4163a674079348c4ae16:2",
   "time_col": "period"
  },
  "energy/eia/region/2026-12.csv": {
-  "max": "2026-12-01T02:00Z",
+  "max": "2026-12-02T02:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 3,
-  "sha1": "fd3b180f64ca1fa735692ee63809c69e7b80075f:2",
+  "rows": 27,
+  "sha1": "216a508b96eb6b785f8dbb90af95e3f5a1d23d46:2",
   "time_col": "period"
  },
  "energy/eia/retail_sales/2001-01.csv.gz": {
@@ -11613,10 +11620,17 @@
   "time_col": "period"
  },
  "energy/eia/subregion/2026-11.csv": {
-  "max": "2026-11-30T08:00Z",
+  "max": "2026-11-30T23:00Z",
   "min": "2026-11-01T00:00Z",
-  "rows": 705,
-  "sha1": "0554800ff0f1b087fdc0a4937f970574004867ba:2",
+  "rows": 720,
+  "sha1": "b764ace5f531791440a1bb13a912aca3327c956d:2",
+  "time_col": "period"
+ },
+ "energy/eia/subregion/2026-12.csv": {
+  "max": "2026-12-01T08:00Z",
+  "min": "2026-12-01T00:00Z",
+  "rows": 9,
+  "sha1": "74fa61609cbccb026327456c6a600cab79602fda:2",
   "time_col": "period"
  },
  "energy/europe/power/2015-01.csv.gz": {
