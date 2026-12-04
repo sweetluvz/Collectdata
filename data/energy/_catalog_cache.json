@@ -2352,10 +2352,10 @@
   "time_col": "timestamp"
  },
  "energy/aemo/price_demand/2026-12.csv": {
-  "max": "2026-12-03T14:00Z",
+  "max": "2026-12-04T14:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 745,
-  "sha1": "e6e44c41855dc0d17843952ed2d1a68c11bcb75f:2",
+  "rows": 1033,
+  "sha1": "caf87de2c57c10dd22215f36e86637c671072e63:2",
   "time_col": "timestamp"
  },
  "energy/airquality/observed/2022-08.csv.gz": {
