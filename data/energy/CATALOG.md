@@ -12,7 +12,7 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/eia/region` | 138 | 100,227 | `period` | 2015-07-01T05:00Z | 2026-12-06T07:00Z | 59.3 MB |
 | `energy/eia/retail_sales` | 309 | 114,948 | `period` | 2001-01 | 2026-09 | 1.8 MB |
 | `energy/eia/subregion` | 96 | 69,489 | `period` | 2019-01-01T00:00Z | 2026-12-05T08:00Z | 12.2 MB |
-| `energy/europe/power` | 144 | 2,184,523 | `timestamp` | 2015-01-01T00:00Z | 2026-12-05T19:15Z | 96.7 MB |
+| `energy/europe/power` | 144 | 2,184,842 | `timestamp` | 2015-01-01T00:00Z | 2026-12-06T05:45Z | 96.7 MB |
 | `energy/europe/price` | 144 | 135,698 | `timestamp` | 2015-01-01T00:00Z | 2026-12-06T22:45Z | 4.5 MB |
 | `energy/gb/carbon_intensity` | 112 | 161,679 | `timestamp` | 2017-09-11T23:00Z | 2026-12-05T23:30Z | 1.0 MB |
 | `energy/gb/demand` | 131 | 187,740 | `timestamp` | 2016-02-29T23:30Z | 2026-12-05T20:00Z | 1.6 MB |
