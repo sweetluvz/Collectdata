@@ -7,11 +7,11 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/aemo/price_demand` | 337 | 944,911 | `timestamp` | 1998-12-06T16:00Z | 2026-12-05T14:00Z | 29.8 MB |
 | `energy/airquality/observed` | 53 | 1,523,304 | `time` | 2022-08-01T00:00Z | 2026-12-06T20:00Z | 23.9 MB |
 | `energy/eia/fuel_prices` | 492 | 130,581 | `period` | 1986-01-02 | 2026-12-01 | 1007.2 KB |
-| `energy/eia/fuel_type` | 102 | 73,899 | `period` | 2018-07-01T05:00Z | 2026-12-05T07:00Z | 46.9 MB |
-| `energy/eia/interchange` | 138 | 100,200 | `period` | 2015-07-01T05:00Z | 2026-12-05T04:00Z | 60.4 MB |
-| `energy/eia/region` | 138 | 100,227 | `period` | 2015-07-01T05:00Z | 2026-12-06T07:00Z | 59.3 MB |
+| `energy/eia/fuel_type` | 102 | 73,923 | `period` | 2018-07-01T05:00Z | 2026-12-06T07:00Z | 47.0 MB |
+| `energy/eia/interchange` | 138 | 100,204 | `period` | 2015-07-01T05:00Z | 2026-12-05T08:00Z | 60.4 MB |
+| `energy/eia/region` | 138 | 100,240 | `period` | 2015-07-01T05:00Z | 2026-12-06T20:00Z | 59.3 MB |
 | `energy/eia/retail_sales` | 309 | 114,948 | `period` | 2001-01 | 2026-09 | 1.8 MB |
-| `energy/eia/subregion` | 96 | 69,489 | `period` | 2019-01-01T00:00Z | 2026-12-05T08:00Z | 12.2 MB |
+| `energy/eia/subregion` | 96 | 69,513 | `period` | 2019-01-01T00:00Z | 2026-12-06T08:00Z | 12.2 MB |
 | `energy/europe/power` | 144 | 2,184,842 | `timestamp` | 2015-01-01T00:00Z | 2026-12-06T05:45Z | 96.7 MB |
 | `energy/europe/price` | 144 | 135,698 | `timestamp` | 2015-01-01T00:00Z | 2026-12-06T22:45Z | 4.5 MB |
 | `energy/gb/carbon_intensity` | 112 | 161,727 | `timestamp` | 2017-09-11T23:00Z | 2026-12-06T23:30Z | 1.0 MB |
