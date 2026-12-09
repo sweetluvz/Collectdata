@@ -2723,10 +2723,10 @@
   "time_col": "time"
  },
  "energy/airquality/observed/2026-12.csv": {
-  "max": "2026-12-08T18:00Z",
+  "max": "2026-12-09T11:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 7480,
-  "sha1": "88bd2d06bd3b1d5f7bea3dfcf75c96e5b5ffb119:2",
+  "rows": 8160,
+  "sha1": "c5d9290968877cad23f2a0d29954da127c7dc0d5:2",
   "time_col": "time"
  },
  "energy/eia/fuel_prices/1986-01.csv.gz": {
@@ -21840,10 +21840,10 @@
   "time_col": "time"
  },
  "energy/weather/era5/2026-12.csv": {
-  "max": "2026-12-02T23:00Z",
+  "max": "2026-12-03T23:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 1920,
-  "sha1": "cf74b64d705d7f6245d901922bee3095c0c1aaa0:2",
+  "rows": 2880,
+  "sha1": "874f6dc2ed6ebfc099c3cdc2d0468f3fc0fb0667:2",
   "time_col": "time"
  },
  "energy/weather/forecast/2026-09.csv.gz": {
@@ -21868,10 +21868,10 @@
   "time_col": "issued_at"
  },
  "energy/weather/forecast/2026-12.csv": {
-  "max": "2026-12-08T18:00Z",
+  "max": "2026-12-09T11:00Z",
   "min": "2026-12-01T02:00Z",
-  "rows": 17760,
-  "sha1": "ce5838cd486e8331131cf5a2e2b7e88620a27bd2:2",
+  "rows": 19200,
+  "sha1": "5f9ce8476cae747155c1eb2775833ba37656e4b9:2",
   "time_col": "issued_at"
  },
  "energy/weather/observed/2026-09.csv.gz": {
@@ -21896,10 +21896,10 @@
   "time_col": "time"
  },
  "energy/weather/observed/2026-12.csv": {
-  "max": "2026-12-08T18:00Z",
+  "max": "2026-12-09T11:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 7480,
-  "sha1": "8dcb4dc9bfe9f8bdf03d75f3cf4512e8677ed7b4:2",
+  "rows": 8160,
+  "sha1": "d5665c8172488d06bf0c054f1eaf43fa30fd302e:2",
   "time_col": "time"
  }
 }
