@@ -14,9 +14,9 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/eia/subregion` | 96 | 69,656 | `period` | 2019-01-01T00:00Z | 2026-12-12T07:00Z | 12.2 MB |
 | `energy/europe/power` | 144 | 2,189,250 | `timestamp` | 2015-01-01T00:00Z | 2026-12-12T07:45Z | 97.3 MB |
 | `energy/europe/price` | 144 | 136,274 | `timestamp` | 2015-01-01T00:00Z | 2026-12-12T22:45Z | 4.5 MB |
-| `energy/gb/carbon_intensity` | 112 | 161,967 | `timestamp` | 2017-09-11T23:00Z | 2026-12-11T23:30Z | 1.0 MB |
-| `energy/gb/demand` | 131 | 188,017 | `timestamp` | 2016-02-29T23:30Z | 2026-12-11T14:30Z | 1.6 MB |
-| `energy/gb/generation` | 133 | 191,777 | `timestamp` | 2015-12-31T23:30Z | 2026-12-11T14:30Z | 5.4 MB |
+| `energy/gb/carbon_intensity` | 112 | 162,015 | `timestamp` | 2017-09-11T23:00Z | 2026-12-12T23:30Z | 1.0 MB |
+| `energy/gb/demand` | 131 | 188,054 | `timestamp` | 2016-02-29T23:30Z | 2026-12-12T09:00Z | 1.6 MB |
+| `energy/gb/generation` | 133 | 191,814 | `timestamp` | 2015-12-31T23:30Z | 2026-12-12T09:00Z | 5.4 MB |
 | `energy/nyiso/lbmp_da` | 324 | 236,232 | `timestamp` | 2000-01-01T05:00Z | 2026-12-13T04:00Z | 8.5 MB |
 | `energy/nyiso/lbmp_rt` | 324 | 235,739 | `timestamp` | 2000-01-01T05:00Z | 2026-12-11T15:00Z | 8.7 MB |
 | `energy/weather/era5` | 144 | 4,183,680 | `time` | 2015-01-01T00:00Z | 2026-12-06T23:00Z | 103.9 MB |
