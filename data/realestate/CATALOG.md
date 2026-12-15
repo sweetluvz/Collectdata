@@ -4,8 +4,8 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 
 | Table | Files | Rows | Time column | From | To | Size |
 |---|---:|---:|---|---|---|---:|
-| `realestate/chotot/ads` | 6 | 103,921 | `list_time` | 2026-07-29T10:25Z | 2026-12-14T16:19Z | 70.9 MB |
-| `realestate/chotot/snapshots` | 4 | 764,823 | `scraped_date` | 2026-09-27 | 2026-12-14 | 22.5 MB |
+| `realestate/chotot/ads` | 6 | 105,303 | `list_time` | 2026-07-29T10:25Z | 2026-12-15T20:52Z | 71.9 MB |
+| `realestate/chotot/snapshots` | 4 | 775,245 | `scraped_date` | 2026-09-27 | 2026-12-15 | 22.8 MB |
 | `realestate/fhfa/hpi_master` | 1 | - | `release` | 2026-09 | 2026-09 | 1.5 MB |
 | `realestate/realtor/inventory_metro` | 1 | - | `release` | 2026-11 | 2026-11 | 11.6 MB |
 | `realestate/zillow/inventory_metro` | 1 | - | `release` | 2026-10 | 2026-10 | 167.5 KB |
