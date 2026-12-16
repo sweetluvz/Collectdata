@@ -4,12 +4,12 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 
 | Table | Files | Rows | Time column | From | To | Size |
 |---|---:|---:|---|---|---|---:|
-| `realestate/chotot/ads` | 6 | 105,303 | `list_time` | 2026-07-29T10:25Z | 2026-12-15T20:52Z | 71.9 MB |
-| `realestate/chotot/snapshots` | 4 | 775,245 | `scraped_date` | 2026-09-27 | 2026-12-15 | 22.8 MB |
+| `realestate/chotot/ads` | 6 | 106,631 | `list_time` | 2026-07-29T10:25Z | 2026-12-16T12:55Z | 72.9 MB |
+| `realestate/chotot/snapshots` | 4 | 785,795 | `scraped_date` | 2026-09-27 | 2026-12-16 | 23.1 MB |
 | `realestate/fhfa/hpi_master` | 1 | - | `release` | 2026-09 | 2026-09 | 1.5 MB |
 | `realestate/realtor/inventory_metro` | 1 | - | `release` | 2026-11 | 2026-11 | 11.6 MB |
-| `realestate/zillow/inventory_metro` | 1 | - | `release` | 2026-10 | 2026-10 | 167.5 KB |
-| `realestate/zillow/sales_count_metro` | 1 | - | `release` | 2026-10 | 2026-10 | 121.8 KB |
-| `realestate/zillow/zhvi_county` | 1 | - | `release` | 2026-10 | 2026-10 | 6.2 MB |
-| `realestate/zillow/zhvi_metro` | 1 | - | `release` | 2026-10 | 2026-10 | 2.1 MB |
-| `realestate/zillow/zori_metro` | 1 | - | `release` | 2026-10 | 2026-10 | 496.2 KB |
+| `realestate/zillow/inventory_metro` | 1 | - | `release` | 2026-11 | 2026-11 | 169.0 KB |
+| `realestate/zillow/sales_count_metro` | 1 | - | `release` | 2026-11 | 2026-11 | 122.3 KB |
+| `realestate/zillow/zhvi_county` | 1 | - | `release` | 2026-11 | 2026-11 | 6.2 MB |
+| `realestate/zillow/zhvi_metro` | 1 | - | `release` | 2026-11 | 2026-11 | 2.1 MB |
+| `realestate/zillow/zori_metro` | 1 | - | `release` | 2026-11 | 2026-11 | 499.4 KB |
