@@ -6884,7 +6884,7 @@
   "max": "2026-12-15T07:00Z",
   "min": "2026-12-01T00:00Z",
   "rows": 344,
-  "sha1": "e85b9502585c304e65a14c668d7b252a80e57b37:2",
+  "sha1": "45c00ec88b1550b3b799d6f8699d459c3df4b7e7:2",
   "time_col": "period"
  },
  "energy/eia/interchange/2015-07.csv.gz": {
@@ -7847,10 +7847,10 @@
   "time_col": "period"
  },
  "energy/eia/interchange/2026-12.csv": {
-  "max": "2026-12-14T08:00Z",
+  "max": "2026-12-15T05:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 321,
-  "sha1": "b5f54d71b99c6e00f2ba6c84fdc9cf6822f87d1a:2",
+  "rows": 342,
+  "sha1": "72cfddb46037f947ed591362aede1ad5b6ebcb66:2",
   "time_col": "period"
  },
  "energy/eia/region/2015-07.csv.gz": {
@@ -8813,10 +8813,10 @@
   "time_col": "period"
  },
  "energy/eia/region/2026-12.csv": {
-  "max": "2026-12-15T14:00Z",
+  "max": "2026-12-16T08:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 351,
-  "sha1": "d873faa259f09ca0436be0c387e24607becbfbb8:2",
+  "rows": 369,
+  "sha1": "ac5b20b1db77e9da7a2b845dd340ae6d7bc5a849:2",
   "time_col": "period"
  },
  "energy/eia/retail_sales/2001-01.csv.gz": {
@@ -11648,10 +11648,10 @@
   "time_col": "period"
  },
  "energy/eia/subregion/2026-12.csv": {
-  "max": "2026-12-15T08:00Z",
+  "max": "2026-12-16T07:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 345,
-  "sha1": "8412e97fd7655984d3a25fb358ca307528ac7641:2",
+  "rows": 368,
+  "sha1": "261a297dcdaf96efec90bac17d2d67f29548a39f:2",
   "time_col": "period"
  },
  "energy/europe/power/2015-01.csv.gz": {
