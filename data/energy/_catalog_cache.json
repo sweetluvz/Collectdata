@@ -6167,10 +6167,10 @@
   "time_col": "period"
  },
  "energy/eia/fuel_prices/2026-12.csv": {
-  "max": "2026-12-08",
+  "max": "2026-12-15",
   "min": "2026-12-01",
-  "rows": 72,
-  "sha1": "36ea3a4b0eb9ff314852019da213102aeb4fdb70:2",
+  "rows": 132,
+  "sha1": "cbca439ecadcd2a5509cb933fcbd6a913970032c:2",
   "time_col": "period"
  },
  "energy/eia/fuel_type/2018-07.csv.gz": {
@@ -6881,10 +6881,10 @@
   "time_col": "period"
  },
  "energy/eia/fuel_type/2026-12.csv": {
-  "max": "2026-12-15T07:00Z",
+  "max": "2026-12-16T07:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 344,
-  "sha1": "45c00ec88b1550b3b799d6f8699d459c3df4b7e7:2",
+  "rows": 368,
+  "sha1": "967c74ef139eddb5dedead0e6d78883ca2521f5a:2",
   "time_col": "period"
  },
  "energy/eia/interchange/2015-07.csv.gz": {
@@ -7847,10 +7847,10 @@
   "time_col": "period"
  },
  "energy/eia/interchange/2026-12.csv": {
-  "max": "2026-12-15T05:00Z",
+  "max": "2026-12-15T08:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 342,
-  "sha1": "72cfddb46037f947ed591362aede1ad5b6ebcb66:2",
+  "rows": 345,
+  "sha1": "1f51e095fc1c490c2ac0e1041e06dff504624c94:2",
   "time_col": "period"
  },
  "energy/eia/region/2015-07.csv.gz": {
@@ -8813,10 +8813,10 @@
   "time_col": "period"
  },
  "energy/eia/region/2026-12.csv": {
-  "max": "2026-12-16T08:00Z",
+  "max": "2026-12-16T21:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 369,
-  "sha1": "ac5b20b1db77e9da7a2b845dd340ae6d7bc5a849:2",
+  "rows": 382,
+  "sha1": "4a26ac0fd895dce50dfe243ccae511f6102b7655:2",
   "time_col": "period"
  },
  "energy/eia/retail_sales/2001-01.csv.gz": {
@@ -11648,10 +11648,10 @@
   "time_col": "period"
  },
  "energy/eia/subregion/2026-12.csv": {
-  "max": "2026-12-16T07:00Z",
+  "max": "2026-12-16T08:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 368,
-  "sha1": "261a297dcdaf96efec90bac17d2d67f29548a39f:2",
+  "rows": 369,
+  "sha1": "7d73d5de056bfe46268f1b751a8c7b1aff99fa76:2",
   "time_col": "period"
  },
  "energy/europe/power/2015-01.csv.gz": {
