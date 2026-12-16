@@ -17,8 +17,8 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/gb/carbon_intensity` | 112 | 162,207 | `timestamp` | 2017-09-11T23:00Z | 2026-12-16T23:30Z | 1.0 MB |
 | `energy/gb/demand` | 131 | 188,269 | `timestamp` | 2016-02-29T23:30Z | 2026-12-16T20:30Z | 1.6 MB |
 | `energy/gb/generation` | 133 | 192,029 | `timestamp` | 2015-12-31T23:30Z | 2026-12-16T20:30Z | 5.4 MB |
-| `energy/nyiso/lbmp_da` | 324 | 236,328 | `timestamp` | 2000-01-01T05:00Z | 2026-12-17T04:00Z | 8.5 MB |
-| `energy/nyiso/lbmp_rt` | 324 | 235,852 | `timestamp` | 2000-01-01T05:00Z | 2026-12-16T08:00Z | 8.8 MB |
+| `energy/nyiso/lbmp_da` | 324 | 236,352 | `timestamp` | 2000-01-01T05:00Z | 2026-12-18T04:00Z | 8.5 MB |
+| `energy/nyiso/lbmp_rt` | 324 | 235,865 | `timestamp` | 2000-01-01T05:00Z | 2026-12-16T21:00Z | 8.8 MB |
 | `energy/weather/era5` | 144 | 4,187,520 | `time` | 2015-01-01T00:00Z | 2026-12-10T23:00Z | 104.3 MB |
 | `energy/weather/forecast` | 4 | 292,666 | `issued_at` | 2026-09-27T08:00Z | 2026-12-16T21:00Z | 28.7 MB |
 | `energy/weather/observed` | 4 | 80,560 | `time` | 2026-09-24T00:00Z | 2026-12-16T21:00Z | 6.8 MB |
