@@ -18564,10 +18564,10 @@
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_da/2026-12.csv": {
-  "max": "2026-12-18T04:00Z",
+  "max": "2026-12-19T04:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 413,
-  "sha1": "fcc535d6a33261ca464f04545bf7d81494e2873a:2",
+  "rows": 437,
+  "sha1": "6fb0dee6f2b54db80b2105cc9af78bb629100e10:2",
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_rt/2000-01.csv.gz": {
@@ -20832,10 +20832,10 @@
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_rt/2026-12.csv": {
-  "max": "2026-12-17T13:00Z",
+  "max": "2026-12-17T22:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 398,
-  "sha1": "83707d61319585e826209d4f7cb53b0d7ebfb8f3:2",
+  "rows": 407,
+  "sha1": "ce17173bf488af40be4e8b97f17403f4989f2435:2",
   "time_col": "timestamp"
  },
  "energy/weather/era5/2015-01.csv.gz": {
