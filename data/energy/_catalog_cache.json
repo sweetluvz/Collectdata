@@ -20832,10 +20832,10 @@
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_rt/2026-12.csv": {
-  "max": "2026-12-17T22:00Z",
+  "max": "2026-12-18T05:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 407,
-  "sha1": "ce17173bf488af40be4e8b97f17403f4989f2435:2",
+  "rows": 414,
+  "sha1": "3346a280074fff9a81ddb73e28d0f1da640ff5d6:2",
   "time_col": "timestamp"
  },
  "energy/weather/era5/2015-01.csv.gz": {
