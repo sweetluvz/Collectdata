@@ -12656,10 +12656,10 @@
   "time_col": "timestamp"
  },
  "energy/europe/power/2026-12.csv": {
-  "max": "2026-12-18T20:30Z",
+  "max": "2026-12-19T03:45Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 12792,
-  "sha1": "4575c819fd571a0e71ca270c2c3bef91e43c4f05:2",
+  "rows": 12994,
+  "sha1": "77f37569039af348cf8187d83523d2ab3b25db95:2",
   "time_col": "timestamp"
  },
  "energy/europe/price/2015-01.csv.gz": {
@@ -13667,7 +13667,7 @@
   "max": "2026-12-19T22:45Z",
   "min": "2026-12-01T00:00Z",
   "rows": 1820,
-  "sha1": "085a471223889a7ec1d868ed6b62978702983f92:2",
+  "sha1": "693e68110f51ce08b39f156c7ef0db48c5f5e56b:2",
   "time_col": "timestamp"
  },
  "energy/gb/carbon_intensity/2017-09.csv.gz": {
