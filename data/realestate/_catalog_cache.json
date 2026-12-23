@@ -24,21 +24,21 @@
   "max": "2026-10-31T23:59Z",
   "min": "2026-10-01T00:00Z",
   "rows": 35790,
-  "sha1": "c9f6e000726d3514981ddee1e6ca4bcdfc003fcb:2",
+  "sha1": "883840eeee3dd22fe4c5cdd31fdcc69d4a7eb7ab:2",
   "time_col": "list_time"
  },
  "realestate/chotot/ads/2026-11.csv": {
   "max": "2026-11-30T23:59Z",
   "min": "2026-11-01T00:00Z",
   "rows": 34428,
-  "sha1": "21bc4344f17a63259aa9563d1fb5beb03d0ecf08:2",
+  "sha1": "3e1822f071627e66bd67aa49abad8260919dfcf8:2",
   "time_col": "list_time"
  },
  "realestate/chotot/ads/2026-12.csv": {
-  "max": "2026-12-22T08:01Z",
+  "max": "2026-12-23T07:49Z",
   "min": "2026-12-01T00:02Z",
-  "rows": 28207,
-  "sha1": "26201b3f283248c23b6d907afb673cb3d6291cfb:2",
+  "rows": 28950,
+  "sha1": "bd27e12403ab5e86fedefa98c28f45d87105534b:2",
   "time_col": "list_time"
  },
  "realestate/chotot/snapshots/2026-09.csv.gz": {
@@ -63,10 +63,10 @@
   "time_col": "scraped_date"
  },
  "realestate/chotot/snapshots/2026-12.csv": {
-  "max": "2026-12-22",
+  "max": "2026-12-23",
   "min": "2026-12-01",
-  "rows": 219096,
-  "sha1": "72c3a543cb0c0f1b81e0d9328e91fc49f56ece40:2",
+  "rows": 229753,
+  "sha1": "25fb0afa5d82ddb61ad1f162d18f599276fc824d:2",
   "time_col": "scraped_date"
  },
  "realestate/fhfa/hpi_master/2026-09.csv.gz": {
