@@ -14448,10 +14448,10 @@
   "time_col": "timestamp"
  },
  "energy/gb/carbon_intensity/2026-12.csv": {
-  "max": "2026-12-26T23:30Z",
+  "max": "2026-12-27T23:30Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 1130,
-  "sha1": "28b2aac0f3f1aeac9364fbb077efdaa0a31fe577:2",
+  "rows": 1178,
+  "sha1": "4bbce94705e93527c340f9c47a42a9c91bb0e390:2",
   "time_col": "timestamp"
  },
  "energy/gb/demand/2016-02.csv.gz": {
@@ -15365,10 +15365,10 @@
   "time_col": "timestamp"
  },
  "energy/gb/demand/2026-12.csv": {
-  "max": "2026-12-26T22:00Z",
+  "max": "2026-12-27T06:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 1245,
-  "sha1": "3cf3324e4228feed41d8b2b0d2849db96f5ad786:2",
+  "rows": 1261,
+  "sha1": "d50fcf3008e331e7db3965f5f3ba50c1bfef9e96:2",
   "time_col": "timestamp"
  },
  "energy/gb/generation/2015-12.csv.gz": {
@@ -16296,10 +16296,10 @@
   "time_col": "timestamp"
  },
  "energy/gb/generation/2026-12.csv": {
-  "max": "2026-12-26T22:00Z",
+  "max": "2026-12-27T06:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 1245,
-  "sha1": "9e48383e5dff604d04f6a3226aa0a9a9c24e2aef:2",
+  "rows": 1261,
+  "sha1": "7e23645ce29f127476898b574e9bfd710f0a0395:2",
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_da/2000-01.csv.gz": {
