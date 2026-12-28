@@ -13664,10 +13664,10 @@
   "time_col": "timestamp"
  },
  "energy/europe/price/2026-12.csv": {
-  "max": "2026-12-28T22:45Z",
+  "max": "2026-12-29T22:45Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 2684,
-  "sha1": "bba56eb034da9477bd967341a7f9db5533fdc4d3:2",
+  "rows": 2780,
+  "sha1": "4819d9fb906e287feafe80fa292cb9ea78d03bd3:2",
   "time_col": "timestamp"
  },
  "energy/gb/carbon_intensity/2017-09.csv.gz": {
