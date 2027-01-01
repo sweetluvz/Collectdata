@@ -20867,10 +20867,17 @@
   "time_col": "timestamp"
  },
  "energy/nyiso/lbmp_rt/2026-12.csv": {
-  "max": "2026-12-31T20:00Z",
+  "max": "2026-12-31T23:00Z",
   "min": "2026-12-01T00:00Z",
-  "rows": 741,
-  "sha1": "2dcf8dcd790179892b0671d36facc519a1e1b165:2",
+  "rows": 744,
+  "sha1": "055f8abc25ac3b25c9e7951e606ef87a02e8a77c:2",
+  "time_col": "timestamp"
+ },
+ "energy/nyiso/lbmp_rt/2027-01.csv": {
+  "max": "2027-01-01T07:00Z",
+  "min": "2027-01-01T00:00Z",
+  "rows": 8,
+  "sha1": "e7b1e0091a61988efb96299bd1ded1417ffc92d1:2",
   "time_col": "timestamp"
  },
  "energy/weather/era5/2015-01.csv.gz": {
