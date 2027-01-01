@@ -4,7 +4,7 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 
 | Table | Files | Rows | Time column | From | To | Size |
 |---|---:|---:|---|---|---|---:|
-| `energy/aemo/price_demand` | 337 | 952,399 | `timestamp` | 1998-12-06T16:00Z | 2026-12-31T14:00Z | 30.0 MB |
+| `energy/aemo/price_demand` | 338 | 952,687 | `timestamp` | 1998-12-06T16:00Z | 2027-01-01T14:00Z | 30.0 MB |
 | `energy/airquality/observed` | 54 | 1,548,224 | `time` | 2022-08-01T00:00Z | 2027-01-01T19:00Z | 24.0 MB |
 | `energy/eia/fuel_prices` | 492 | 130,701 | `period` | 1986-01-02 | 2026-12-15 | 992.2 KB |
 | `energy/eia/fuel_type` | 102 | 74,211 | `period` | 2018-07-01T05:00Z | 2026-12-18T07:00Z | 46.3 MB |
