@@ -18,7 +18,7 @@ Auto-generated after every collection run by `scripts/build_catalog.py`.
 | `energy/gb/demand` | 132 | 189,057 | `timestamp` | 2016-02-29T23:30Z | 2027-01-02T06:30Z | 1.6 MB |
 | `energy/gb/generation` | 134 | 192,817 | `timestamp` | 2015-12-31T23:30Z | 2027-01-02T06:30Z | 5.4 MB |
 | `energy/nyiso/lbmp_da` | 325 | 236,736 | `timestamp` | 2000-01-01T05:00Z | 2027-01-03T04:00Z | 8.5 MB |
-| `energy/nyiso/lbmp_rt` | 325 | 236,248 | `timestamp` | 2000-01-01T05:00Z | 2027-01-01T20:00Z | 8.7 MB |
+| `energy/nyiso/lbmp_rt` | 325 | 236,259 | `timestamp` | 2000-01-01T05:00Z | 2027-01-02T07:00Z | 8.7 MB |
 | `energy/weather/era5` | 144 | 4,203,840 | `time` | 2015-01-01T00:00Z | 2026-12-27T23:00Z | 103.7 MB |
 | `energy/weather/forecast` | 5 | 352,426 | `issued_at` | 2026-09-27T08:00Z | 2027-01-02T06:00Z | 23.1 MB |
 | `energy/weather/observed` | 5 | 96,280 | `time` | 2026-09-24T00:00Z | 2027-01-02T06:00Z | 6.2 MB |
